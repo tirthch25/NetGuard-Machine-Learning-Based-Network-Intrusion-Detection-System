@@ -1,0 +1,68 @@
+Feature,Importance
+Fwd Pkts/s,0.3522533
+Fwd Header Len,0.34785572
+Flow Byts/s,0.09404184
+URG Flag Cnt,0.045803495
+Pkt Len Mean,0.03676317
+Bwd Pkt Len Max,0.032759223
+FIN Flag Cnt,0.014519597
+Tot Bwd Pkts,0.008022988
+Fwd Seg Size Min,0.007111181
+Fwd Pkt Len Std,0.0062920237
+Pkt Len Std,0.005545429
+Fwd Pkt Len Mean,0.005085502
+Bwd IAT Min,0.0046706055
+Flow IAT Mean,0.003459455
+Init Fwd Win Byts,0.0033247517
+Init Bwd Win Byts,0.0028701813
+Bwd IAT Std,0.0027944907
+ACK Flag Cnt,0.002414264
+Fwd IAT Std,0.0020788684
+Fwd IAT Min,0.0020294401
+TotLen Fwd Pkts,0.0018352777
+Bwd Pkt Len Mean,0.0017924835
+Bwd Pkt Len Std,0.0013985098
+Bwd Pkts/s,0.0013927523
+Flow Pkts/s,0.0013713379
+RST Flag Cnt,0.0010851193
+Tot Fwd Pkts,0.0010402028
+Flow IAT Min,0.001038506
+ECE Flag Cnt,0.00096918346
+Fwd Pkt Len Max,0.0009139696
+Active Mean,0.00090105477
+Flow Duration,0.0007328389
+Fwd IAT Mean,0.0007298267
+Fwd IAT Max,0.0006996487
+Idle Mean,0.0006680931
+Active Max,0.00054225733
+Down/Up Ratio,0.00047268096
+Active Min,0.00045419953
+TotLen Bwd Pkts,0.00038118337
+Protocol,0.00033857627
+Bwd IAT Mean,0.0002933393
+Idle Min,0.00024367792
+Idle Max,0.00019828868
+Bwd Header Len,0.00017714761
+Flow IAT Std,0.00015385436
+Fwd IAT Tot,0.00013210201
+Fwd Act Data Pkts,0.00013048822
+Bwd IAT Tot,6.531781e-05
+Flow IAT Max,5.4345477e-05
+Pkt Len Max,2.7516591e-05
+Idle Std,2.5541882e-05
+Pkt Size Avg,2.3174658e-05
+Fwd Pkt Len Min,1.3679608e-05
+Active Std,5.6624244e-06
+Bwd IAT Max,2.691337e-06
+Fwd PSH Flags,0.0
+Bwd Pkt Len Min,0.0
+Pkt Len Var,0.0
+Pkt Len Min,0.0
+Bwd Seg Size Avg,0.0
+Fwd Seg Size Avg,0.0
+PSH Flag Cnt,0.0
+SYN Flag Cnt,0.0
+Subflow Fwd Pkts,0.0
+Subflow Fwd Byts,0.0
+Subflow Bwd Pkts,0.0
+Subflow Bwd Byts,0.0

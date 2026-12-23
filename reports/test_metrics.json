@@ -1,0 +1,32 @@
+{
+  "model_name": "XGBoost",
+  "tuned": false,
+  "params": "baseline defaults",
+  "use_dst_port": false,
+  "feature_count": 67,
+  "train_time_seconds": 20.3,
+  "validation_metrics": {
+    "Accuracy": 0.9997543820475606,
+    "Precision": 0.998768344724699,
+    "Recall": 0.999895798961463,
+    "F1": 0.9993317538424155,
+    "False Alarm Rate": 0.0002774369514758864,
+    "TN": 255843,
+    "FP": 71,
+    "FN": 6,
+    "TP": 57575,
+    "ROC-AUC": 0.9999996214317483
+  },
+  "test_metrics": {
+    "Accuracy": 0.9997767116645826,
+    "Precision": 0.998976209894324,
+    "Recall": 0.9998089647626821,
+    "F1": 0.9993924138529642,
+    "False Alarm Rate": 0.00023054529824355742,
+    "TN": 255856,
+    "FP": 59,
+    "FN": 11,
+    "TP": 57570,
+    "ROC-AUC": 0.9999997195273871
+  }
+}

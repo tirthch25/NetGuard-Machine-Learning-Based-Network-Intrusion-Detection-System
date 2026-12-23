@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Datasets (large CSV files)
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+
+# Keep folder structure with .gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+!reports/.gitkeep
+
+# Saved large models (optional: remove next line if you want to commit small models)
+# models/*.joblib
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
