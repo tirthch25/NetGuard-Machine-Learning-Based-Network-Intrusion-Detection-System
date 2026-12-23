@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:09:23",
+  "generated_at": "2026-12-23T15:04:34",
   "best_model_name": "XGBoost",
   "tuned": false,
   "best_params": "baseline defaults",
@@ -85,24 +85,24 @@
     "Precision": 0.998768344724699,
     "Recall": 0.999895798961463,
     "F1": 0.9993317538424155,
+    "ROC-AUC": 0.9999996214317483,
     "False Alarm Rate": 0.0002774369514758864,
     "TN": 255843,
     "FP": 71,
     "FN": 6,
-    "TP": 57575,
-    "ROC-AUC": 0.9999996214317483
+    "TP": 57575
   },
   "test_metrics": {
     "Accuracy": 0.9997767116645826,
     "Precision": 0.998976209894324,
     "Recall": 0.9998089647626821,
     "F1": 0.9993924138529642,
+    "ROC-AUC": 0.9999997195273871,
     "False Alarm Rate": 0.00023054529824355742,
     "TN": 255856,
     "FP": 59,
     "FN": 11,
-    "TP": 57570,
-    "ROC-AUC": 0.9999997195273871
+    "TP": 57570
   },
   "cleaning_summary": {
     "files_loaded": [
@@ -223,7 +223,6 @@
       "FTP-BruteForce": 54,
       "DoS attacks-SlowHTTPTest": 43
     },
-    "has_dst_port": true,
-    "large_file_max_rows_setting": 300000
+    "has_dst_port": true
   }
 }

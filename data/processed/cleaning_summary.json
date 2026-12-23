@@ -117,6 +117,5 @@
     "FTP-BruteForce": 54,
     "DoS attacks-SlowHTTPTest": 43
   },
-  "has_dst_port": true,
-  "large_file_max_rows_setting": 300000
+  "has_dst_port": true
 }
